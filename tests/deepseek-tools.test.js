@@ -194,12 +194,12 @@ test('search: 结果映射 title/url/site_name/date/summary/snippet，去重并�
 test('search: 上游真实收到的 prompt 要求联网检索，且 model 透传', async () => {
   const duck = new MockDuckClient();
   duck.chatBehavior = searchBehavior();
-  await withServer({ duck, config: makeConfig({ webTools: { searchModel: 'claude-haiku-4-5' } }) }, async ({ baseUrl }) => {
+  await withServer({ duck, config: makeConfig({ webTools: { searchModel: 'claude-haiku-5-5' } }) }, async ({ baseUrl }) => {
     const res = await v1Request(baseUrl, '/v1/tools/search', { method: 'POST', body: { query: 'vue 3.5 发布说明' } });
     assert.equal(res.status, 200);
     assert.equal(duck.calls.chat.length, 1);
     const call = duck.calls.chat[0].params;
-    assert.equal(call.model, 'claude-haiku-4-5');
+    assert.equal(call.model, 'claude-haiku-5-5');
     assert.equal(call.webSearch, true);
     assert.equal(call.reasoningEffort, 'none');
     const prompt = call.messages[0].content;

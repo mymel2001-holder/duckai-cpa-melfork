@@ -140,7 +140,7 @@ node scripts/live-check.mjs --api-key <data/keys.json 中的 key>   # 真实上�
 
 | # | 能力 | 结果 | 证据 |
 | --- | --- | --- | --- |
-| 1 | 自动压缩仅白名单模型 | ✅ | 9 个白名单模型（claude-haiku-4-5/5-5、sonnet-4-6/5-5、opus-4-8/5-5、gpt-5.4-mini、gpt-5.6-terra/sol）；`gpt-6-luna` 不支持自动压缩，工具栏显示「不支持自动压缩」 |
+| 1 | 自动压缩仅白名单模型 | ✅ | 9 个白名单模型（claude-haiku-5-5/5-5、sonnet-4-6/5-5、opus-4-8/5-5、gpt-5.4-mini、gpt-5.6-terra/sol）；`gpt-6-luna` 不支持自动压缩，工具栏显示「不支持自动压缩」 |
 | 2 | 触发按 pair/activation（非字符） | ✅ | `activationTargetPairCount` 优先（target>covered 且 <=activePairs），否则 fallback `activePairs-covered>=4 && activePairs>=4`；字符阈值降为兜底 200000；源码见 `docs/COMPACTION-RESEARCH.md` |
 | 3 | 服务端 DONE 标记解析 | ✅ | `[SUMMARY_REFRESH_HINT]`（URL 编码 JSON，含 thresholdTokens）→ `session.pendingCompaction`；`[SUMMARY_INVALID]`、`[LIMIT_CONVERSATION]`（先 compact 重试再 trim）；标记从正文剥离 |
 | 4 | 摘要可见（折叠块） | ✅ | 消息流顶部「上下文摘要 · 覆盖 N 条消息」默认折叠，展开显示全文（等宽/可选中），支持复制、编辑（PATCH summary）、清除压缩（DELETE，恢复全量消息）；头部徽章联动展开（截图 `admin-chat-summary-fold.png`） |

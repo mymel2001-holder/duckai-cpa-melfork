@@ -75,7 +75,7 @@ API：
   "display_name": "Claude Opus 5.5" }
 ```
 
-- Free 可用（匿名可用）：`gpt-6-luna`、`gpt-5.4-mini`、`claude-haiku-4-5`、`mistral-small-2603`、`tinfoil/gpt-oss-120b`、`tinfoil/gemma4-31b`
+- Free 可用（匿名可用）：`gpt-6-luna`、`gpt-5.4-mini`、`claude-haiku-5-5`、`mistral-small-2603`、`tinfoil/gpt-oss-120b`、`tinfoil/gemma4-31b`
 - 付费（Plus/Pro 订阅）：`gpt-5.6-terra`、`gpt-5.6-sol`、`claude-sonnet-5-5`、`claude-opus-5-5`
 - 配置 `duck.allowPaidModels` 默认 `false`：
   - `GET /v1/models` 仍列出全部模型；付费模型 `paid:true, available:false, requires_subscription:true`
@@ -557,7 +557,7 @@ data: {"type":"error","message":"...","code":"...","status":429}
 
 ### 19.1 自动压缩触发规则
 
-1. **模型白名单**（`compactionSupported`）：`claude-haiku-4-5`/`claude-haiku-5-5`、`claude-sonnet-4-6`/`claude-sonnet-5-5`、`claude-opus-4-8`/`claude-opus-5-5`、`gpt-5.4-mini`、`gpt-5.6-terra`、`gpt-5.6-sol`。**gpt-6-luna 等非白名单模型绝不自动压缩**（仅手动 compact）。
+1. **模型白名单**（`compactionSupported`）：`claude-haiku-5-5`/`claude-haiku-5-5`、`claude-sonnet-4-6`/`claude-sonnet-5-5`、`claude-opus-4-8`/`claude-opus-5-5`、`gpt-5.4-mini`、`gpt-5.6-terra`、`gpt-5.6-sol`。**gpt-6-luna 等非白名单模型绝不自动压缩**（仅手动 compact）。
 2. **按 pair 触发**：`activePairs = floor(messages.length / 2)`，`coveredPairCount` 来自已有 summary：
    - 模型提供 `activationTargetPairCount > 0` → `activePairs >= activationTargetPairCount`；
    - 否则 fallback：`activePairs - coveredPairCount >= 4 && activePairs >= 4`。

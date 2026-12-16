@@ -18,7 +18,7 @@ import { MockDuckClient } from './helpers/mock-duck.js';
 const FREE_MODELS = [
   'gpt-6-luna',
   'gpt-5.4-mini',
-  'claude-haiku-4-5',
+  'claude-haiku-5-5',
   'mistral-small-2603',
   'tinfoil/gpt-oss-120b',
   'tinfoil/gemma4-31b'

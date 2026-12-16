@@ -584,7 +584,7 @@ Free 档位可用性以 `capabilities.accessLevel` 为准；付费模型在匿�
 | --- | --- | --- | --- | --- | --- | --- |
 | `gpt-6-luna` | GPT-6 Luna | reasoning | free | ✅ | `none`, `low` | WebSearch / GenerateImage / … |
 | `gpt-5.4-mini` | GPT-5.4 mini | reasoning | free | ✅ | `none`, `low`, `medium` | WebSearch / GenerateImage / … |
-| `claude-haiku-4-5` | Claude Haiku 4.5 | reasoning | free | ✅ | `none`, `low` | WebSearch / … |
+| `claude-haiku-5-5` | Claude Haiku 5.5 | reasoning | free | ✅ | `none`, `low` | WebSearch / … |
 | `mistral-small-2603` | Mistral Small 4 | general | free | ✅ | — | — |
 | `tinfoil/gpt-oss-120b` | gpt-oss 120B | reasoning | free | ✅ | `low` | WebSearch / …（加密） |
 | `tinfoil/gemma4-31b` | Gemma 4 31B | reasoning | free | ✅ | `none`, `low` | WebSearch / …（加密） |

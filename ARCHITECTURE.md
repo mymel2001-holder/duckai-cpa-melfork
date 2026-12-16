@@ -193,7 +193,7 @@ data: [DONE]
 | --- | --- | --- | --- | --- |
 | `gpt-6-luna` | GPT-6 Luna | reasoning | none, low | WebSearch, GenerateImage, ... |
 | `gpt-5.4-mini` | GPT-5.4 mini | reasoning | none, low, medium | 同上 |
-| `claude-haiku-4-5` | Claude Haiku 4.5 | reasoning | none, low | WebSearch 等 |
+| `claude-haiku-5-5` | Claude Haiku 5.5 | reasoning | none, low | WebSearch 等 |
 | `claude-haiku-5-5` | Claude Haiku 5.5 | reasoning | none, low | WebSearch 等（Internal） |
 | `mistral-small-2603` | Mistral Small 4 | general | - | - |
 | `tinfoil/gpt-oss-120b` | gpt-oss 120B | reasoning | low | WebSearch 等（加密） |

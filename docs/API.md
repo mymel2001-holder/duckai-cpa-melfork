@@ -187,7 +187,7 @@ curl http://127.0.0.1:8787/v1/models \
 
 | 分类 | 模型 id |
 | --- | --- |
-| **免费**（匿名可用） | `gpt-6-luna`、`gpt-5.4-mini`、`claude-haiku-4-5`、`mistral-small-2603`、`tinfoil/gpt-oss-120b`、`tinfoil/gemma4-31b` |
+| **免费**（匿名可用） | `gpt-6-luna`、`gpt-5.4-mini`、`claude-haiku-5-5`、`mistral-small-2603`、`tinfoil/gpt-oss-120b`、`tinfoil/gemma4-31b` |
 | **付费**（Plus/Pro 订阅） | `gpt-5.6-terra`、`gpt-5.6-sol`、`claude-sonnet-5-5`、`claude-opus-5-5` |
 
 - `allowPaidModels=false`（默认）：`/v1/models` 仍列出付费模型，但 `paid:true, available:false, requires_subscription:true`；

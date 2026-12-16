@@ -121,7 +121,7 @@ test('模型不支持生图：400 model_not_supported，只列出当前配置可
   await withServer({ duck, config: makeConfig({ ...ADMIN }) }, async ({ baseUrl }) => {
     const res = await v1Request(baseUrl, '/v1/images/generations', {
       method: 'POST',
-      body: { model: 'claude-haiku-4-5', prompt: 'x' }
+      body: { model: 'claude-haiku-5-5', prompt: 'x' }
     });
     assert.equal(res.status, 400, res.text.slice(0, 300));
     assert.equal(res.json.error.code, 'model_not_supported');

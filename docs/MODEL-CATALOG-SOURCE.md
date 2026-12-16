@@ -114,7 +114,7 @@ bundle 约 1,954,600 起可见 `gpt-5.6-terra`、`claude-haiku-5-5` 等完整定
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | gpt-6-luna | reasoning | Free/Plus/Pro | none/low | 16000 | 未在定义中确认 | WebSearch/Related/FindInDocument/ReadDocument/Location/GenerateImage | ✅ free |
 | gpt-5.4-mini | reasoning | Free/Plus/Pro | none/low/medium | 16000 | 未确认 | 同上 | ✅ free |
-| claude-haiku-4-5 | reasoning | Free/Plus/Pro | none/low | 16000 | 未确认 | WebSearch/Related/FindInDocument/ReadDocumentSelection/ReadDocument/Location | ✅ free |
+| claude-haiku-5-5 | reasoning | Free/Plus/Pro | none/low | 16000 | 未确认 | WebSearch/Related/FindInDocument/ReadDocumentSelection/ReadDocument/Location | ✅ free |
 | mistral-small-2603 | general | Free/Plus/Pro | （无推理档） | 16000 | 未确认 | 无工具 | ✅ free |
 | tinfoil/gpt-oss-120b | reasoning | Free/Plus/Pro | low | 16000 | 未确认 | WebSearch/Location/FindInDocument/ReadDocument/ReadDocumentSelection | ✅ free |
 | tinfoil/gemma4-31b | reasoning | Free/Plus/Pro | none/low | 16000 | 未确认 | 同上 | ✅ free |
@@ -142,7 +142,7 @@ bundle 约 1,954,600 起可见 `gpt-5.6-terra`、`claude-haiku-5-5` 等完整定
 | --- | --- | --- | --- | --- | --- |
 | gpt-6-luna | ❌ | free | ❌ | 16000 | none/low |
 | gpt-5.4-mini | ❌ | free | ✅ | 16000 | none/low/medium |
-| claude-haiku-4-5 | ❌ | free | ✅ | 16000 | none/low |
+| claude-haiku-5-5 | ❌ | free | ✅ | 16000 | none/low |
 | mistral-small-2603 | ❌ | free | ❌ | 16000 | —（无推理档） |
 | tinfoil/gpt-oss-120b | ❌ | free | ❌ | 16000 | low |
 | tinfoil/gemma4-31b | ❌ | free | ❌ | 16000 | none/low |

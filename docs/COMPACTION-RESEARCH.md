@@ -13,7 +13,7 @@
 bundle 模块 `76036`：
 
 ```js
-const r = ["claude-haiku-4-5","claude-haiku-5-5","claude-sonnet-4-6","claude-sonnet-5-5",
+const r = ["claude-haiku-5-5","claude-haiku-5-5","claude-sonnet-4-6","claude-sonnet-5-5",
            "claude-opus-4-8","claude-opus-5-5","gpt-5.4-mini","gpt-5.6-terra","gpt-5.6-sol"];
 const a = [...同 r...];          // 允许 pair fallback 的模型（Og）
 const o = ["claude-haiku-5-5"];  // 仅 internal tier 可用压缩
@@ -157,7 +157,7 @@ fixedCostWindowUsage, ads, warnConversationLimit, stopReason, markers}`），供
 | --- | --- | --- | --- | --- |
 | gpt-6-luna | free | 16000 | ❌ | 不在白名单；summarize 实测 404 ERR_MODEL_UNAVAILABLE |
 | gpt-5.4-mini | free | 16000 | ✅ | fallback pair 规则可用；真实 summarize 200（probe） |
-| claude-haiku-4-5 | free | 16000 | ✅ | |
+| claude-haiku-5-5 | free | 16000 | ✅ | |
 | claude-haiku-5-5 | 目录外 | 16000 | ⚠️ internal-only | 非 internal tier → false |
 | claude-sonnet-4-6 | 目录外 | 16000（bundle） | ✅ | |
 | claude-sonnet-5-5 | plus | 16000 | ✅ | |

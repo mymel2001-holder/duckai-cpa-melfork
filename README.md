@@ -124,7 +124,7 @@ Model IDs are resolved dynamically; aliases (e.g. `gpt-6`, `duck`) are accepted.
 | --- | --- | --- | --- |
 | **GPT-6 Luna** | `gpt-6-luna`, `gpt-6`, `luna`, `default` | OpenAI | Free |
 | **GPT-5.4 mini** | `gpt-5.4-mini`, `gpt-4o-mini` | OpenAI | Free |
-| **Claude Haiku 4.5** | `claude-haiku-4-5`, `claude-haiku-4.5`, `claude` | Anthropic | Free |
+| **Claude Haiku 5.5** | `claude-haiku-5-5`, `claude-haiku-4.5`, `claude` | Anthropic | Free |
 | **Mistral Small 4** | `mistral-small-2603`, `mistral` | Mistral AI | Free |
 | **gpt-oss 120B** | `tinfoil/gpt-oss-120b`, `oss-120b` | Tinfoil | Free |
 | **Gemma 4 31B** | `tinfoil/gemma4-31b`, `gemma` | Google | Free |
@@ -311,7 +311,7 @@ import OpenAI from "openai";
 
 const client = new OpenAI({ baseURL: "http://127.0.0.1:8787/v1", apiKey: "sk-your-api-key" });
 const res = await client.chat.completions.create({
-  model: "claude-haiku-4-5",
+  model: "claude-haiku-5-5",
   messages: [{ role: "user", content: "Hello!" }]
 });
 console.log(res.choices[0].message.content);

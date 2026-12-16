@@ -13,7 +13,7 @@
 //   supportedTools           string[]                    — upstream tool names (WebSearch / GenerateImage / …)
 //   displayName              string                       — human readable name
 //
-// Free (anonymous) models — ADMIN_API_V2 §4: gpt-6-luna, gpt-5.4-mini, claude-haiku-4-5,
+// Free (anonymous) models — ADMIN_API_V2 §4: gpt-6-luna, gpt-5.4-mini, claude-haiku-5-5,
 // mistral-small-2603, tinfoil/gpt-oss-120b, tinfoil/gemma4-31b.
 // Paid (Plus/Pro) models: gpt-5.6-terra, gpt-5.6-sol, claude-sonnet-5-5, claude-opus-5-5.
 
@@ -55,11 +55,11 @@ export const DUCK_MODELS = [
     costRank: 5
   },
   {
-    model: 'claude-haiku-4-5',
+    model: 'claude-haiku-5-5',
     modelName: 'Claude',
-    modelVariant: 'Haiku 4.5',
-    displayName: 'Claude Haiku 4.5',
-    shortName: 'Haiku 4.5',
+    modelVariant: 'Haiku 5.5',
+    displayName: 'Claude Haiku 5.5',
+    shortName: 'Haiku 5.5',
     createdBy: 'Anthropic',
     modelType: 'reasoning',
     ...FREE_TIER,

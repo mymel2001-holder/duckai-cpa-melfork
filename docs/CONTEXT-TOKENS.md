@@ -60,7 +60,7 @@ node scripts/limit-probe-gateway.mjs --admin-token <ADMIN> \
 | gpt-6-luna | **英文 ASCII** | 19,600 / 19,900 / 20,000 | ❌ HTTP 413 `context_length_exceeded` |
 | gpt-5.4-mini | 中文 | 16,000 / 16,100 | ✅ HTTP 200 |
 | gpt-5.4-mini | 中文 | 20,000 | ❌ HTTP 413 `context_length_exceeded` |
-| claude-haiku-4-5 | 中文 | 16,000 / 16,100 | ✅ HTTP 200 |
+| claude-haiku-5-5 | 中文 | 16,000 / 16,100 | ✅ HTTP 200 |
 
 **结论：**
 
@@ -155,7 +155,7 @@ node scripts/limit-probe-gateway.mjs --admin-token <ADMIN> --models gpt-6-luna,g
 | --- | --- | --- | --- | --- | --- | --- |
 | gpt-6-luna | ❌ | —（不压缩） | 前端 16,000；真实 ~19,5xx 字符（实测） | 上游 `ERR_CONVERSATION_LIMIT`，文案要求新开会话；**不自动清空/新开** | 未公布；实测 ≥6,427 字符（下界） | 压缩白名单=源码证据；input/会话=源码+实测；输出=实测下界 |
 | gpt-5.4-mini | ✅ | fallback 4 pair（实测第 6 轮触发）；activation 未在静态目录 | 前端 16,000；实测 16,100 通过、20,000 413 | 摘要后同会话继续（Summarize and Continue） | 未公布；实测 ≥4,335 字符 | 白名单=源码；触发=源码+实测 |
-| claude-haiku-4-5 | ✅ | 同上（fallback ≥4 pair） | 16,000；实测 16,100 通过 | summarize_and_continue | 未知 | 白名单=源码；输入上限=部分实测 |
+| claude-haiku-5-5 | ✅ | 同上（fallback ≥4 pair） | 16,000；实测 16,100 通过 | summarize_and_continue | 未知 | 白名单=源码；输入上限=部分实测 |
 | mistral-small-2603 | ❌ | — | 16,000（无实测） | 新开会话（推断同非白名单行为） | 未知 | 白名单=源码；上限行为=推断 |
 | tinfoil/gpt-oss-120b | ❌ | — | 16,000（无实测） | 新开会话（推断） | 未知 | 源码白名单 + 推断 |
 | tinfoil/gemma4-31b | ❌ | — | 16,000（无实测） | 新开会话（推断） | 未知 | 同上 |

@@ -71,7 +71,7 @@ curl http://127.0.0.1:8787/v1/models \
 
 ```text
 gpt-6 / luna / default  → gpt-6-luna
-claude                  → claude-haiku-4-5
+claude                  → claude-haiku-5-5
 duck                    → 默认模型
 ```
 
