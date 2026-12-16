@@ -39,8 +39,7 @@ env:
     duckai-cpa-linux-arm64
     duckai-cpa-linux-arm64-musl
     duckai-cpa-darwin-x64
-    duckai-cpa-darwin-arm64
-
+    
 jobs:
   publish:
     name: Publish release from CI artifacts
@@ -189,7 +188,7 @@ jobs:
           mkdir -p assets
           (cd dist/duckai-cpa-windows-x64 \
             && zip -9 "../../assets/duckai-cpa-windows-x64.zip" duckai-cpa.exe RUN-README.txt)
-          for platform in linux-x64 linux-x64-musl linux-arm64 linux-arm64-musl darwin-x64 darwin-arm64; do
+          for platform in linux-x64 linux-x64-musl linux-arm64 linux-arm64-musl darwin-x64; do
             # download-artifact 不保留可执行位。
             chmod +x "dist/duckai-cpa-${platform}/duckai-cpa"
             tar -C "dist/duckai-cpa-${platform}" -czf "assets/duckai-cpa-${platform}.tar.gz" \
@@ -220,7 +219,6 @@ jobs:
             echo "| Linux arm64 (glibc) | [duckai-cpa-linux-arm64.tar.gz](${BASE}/duckai-cpa-linux-arm64.tar.gz) |"
             echo "| Linux arm64 (musl: Alpine) | [duckai-cpa-linux-arm64-musl.tar.gz](${BASE}/duckai-cpa-linux-arm64-musl.tar.gz) |"
             echo "| macOS Intel | [duckai-cpa-darwin-x64.tar.gz](${BASE}/duckai-cpa-darwin-x64.tar.gz) |"
-            echo "| macOS Apple Silicon | [duckai-cpa-darwin-arm64.tar.gz](${BASE}/duckai-cpa-darwin-arm64.tar.gz) |"
             echo ""
             echo "## Quick start"
             echo ""
