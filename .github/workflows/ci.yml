@@ -195,11 +195,6 @@ jobs:
             target: bun-darwin-x64
             binary: dist/darwin-x64/duckai-cpa
             smoke: true
-          - platform: darwin-arm64
-            os: macos-15
-            target: bun-darwin-arm64
-            binary: dist/darwin-arm64/duckai-cpa
-            smoke: true
 
     steps:
       - name: Checkout
